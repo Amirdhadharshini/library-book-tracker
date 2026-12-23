@@ -43,7 +43,7 @@ def home():
 
     <body style="font-family:Arial; margin:40px">
 
-        <h1>Library Book Tracker - Version 2</h1>
+        <h1>Library Book Tracker - Version 3</h1>
         <p>Welcome to our Digital Library!</p>
 
         <form method="post">
